@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-dailymotion-video-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Dailymotion Video Search. Videos by keyword, channel, or URL from the public Data API. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs"
