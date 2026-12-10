@@ -1,0 +1,48 @@
+{
+  "name": "mamba-dailymotion-video-search",
+  "displayName": "Dailymotion Video Search",
+  "version": "1.0.2",
+  "description": "MCP server for Dailymotion Video Search. Videos by keyword, channel, or URL from the public Data API. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/dailymotion-video-search",
+  "repository": "https://github.com/mambalabsdev/mcp-dailymotion-video-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dailymotion",
+    "dailymotion scraper",
+    "video search",
+    "video metadata",
+    "channel videos",
+    "dailymotion api"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/dailymotion-video-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-dailymotion-video-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-dailymotion-video-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-dailymotion-video-search@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
