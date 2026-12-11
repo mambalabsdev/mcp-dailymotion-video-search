@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search Dailymotion videos by keyword, channel, or URL",
     description:
-      "Give search terms, Dailymotion channel names, or video URLs. Returns one row per public Dailymotion video from Dailymotion's public Data API: title, description, views, likes, duration, publish date, channel name, channel followers, category, tags, language, country, and links. Filters: sort, language, publish date range. Pay per event on Apify: 0.005 USD per video row.",
+      "Give search terms, Dailymotion channel names, or video URLs. Returns one row per public Dailymotion video from Dailymotion's public Data API: title, description, views, likes, views per day, like rate, duration, publish date, channel name, channel followers, category, tags, language, country, and links. Filters: sort, language, publish date range. Pay per event on Apify: 0.005 USD per video row.",
     annotations: {
       title: "Search Dailymotion videos by keyword, channel, or URL",
       readOnlyHint: true,

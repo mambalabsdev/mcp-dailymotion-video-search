@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Dailymotion Video Search actor on Apify. Dailym
 
 ## What it does
 
-Give search terms, channel names, or video URLs. The actor reads Dailymotion's public Data API and returns one row per video: title, description, views, likes, duration, publish date, channel, followers, category, tags, language, country, and links. Each search term is one search; Dailymotion returns at most 1,000 videos per search. Channels list their uploads, newest first by default.
+Give search terms, channel names, or video URLs. The actor reads Dailymotion's public Data API and returns one row per video: title, description, views, likes, views per day, like rate, duration, publish date, channel, followers, category, tags, language, country, and links. Each search term is one search; Dailymotion returns at most 1,000 videos per search. Channels list their uploads, newest first by default.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
