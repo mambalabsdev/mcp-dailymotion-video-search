@@ -1,7 +1,7 @@
 {
   "name": "mamba-dailymotion-video-search",
   "displayName": "Dailymotion Video Search",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Dailymotion Video Search. Videos by keyword, channel, or URL from the public Data API. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -38,7 +38,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-dailymotion-video-search@1.0.2"
+        "@mambalabsdev/mcp-dailymotion-video-search@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
